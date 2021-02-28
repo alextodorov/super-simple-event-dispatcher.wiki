@@ -1,4 +1,5 @@
-Welcome to the ### Super Simple Event Dispatcher wiki!
+
+Welcome to the **Super Simple Event Dispatcher** wiki!
 
 ## How to use it:
 
