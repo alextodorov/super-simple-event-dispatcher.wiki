@@ -7,13 +7,13 @@ Welcome to the **Super Simple Event Dispatcher** wiki!
    
    `$provider = new EventProvider();`
 
-   Than register listeners:
+   Then register listeners:
 
    `$provider->addListener($listener, $eventName, $priority);`
     
    Listeners could be any callable (function, object etc.)
 
-   Than create a dispatcher and pass the provider as an argument:
+   Then create a dispatcher and pass the provider as an argument:
 
    `$dispatcher = new EventDispatcher($provider);`
 
